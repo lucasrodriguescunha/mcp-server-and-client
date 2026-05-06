@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "Lucas Rodrigues Cunha",
+        "email": "lucas@email.com",
+        "address": "Av. Sinhô Drummond",
+        "phone": "+55 32 9 9996-6023"
+    },
+    {
+        "id": 2,
+        "name": "Mariana Souza Lima",
+        "email": "mariana@email.com",
+        "address": "Rua das Flores",
+        "phone": "+55 31 9 8888-1234"
+    },
+    {
+        "id": 3,
+        "name": "Carlos Henrique Alves",
+        "email": "carlos@email.com",
+        "address": "Av. Brasil",
+        "phone": "+55 21 9 7777-5678"
+    },
+    {
+        "id": 4,
+        "name": "João",
+        "email": "joao@email.com",
+        "address": "Av. São João Batista",
+        "phone": "32 99999999"
+    }
+]
